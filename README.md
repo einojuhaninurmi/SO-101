@@ -1,4 +1,4 @@
-# SO-101 Brick Inspection — Junction 2026
+# SO-101 Brick Inspection, Junction 2026
 
 South Mafia Robotics' prototype for the Intel Physical AI Challenge at Junction 2026.
 
