@@ -13,9 +13,8 @@ The station used an SO-101 leader/follower pair and three camera views.
 - Ran robot-policy inference through OpenVINO on an Intel iGPU.
 - Evaluated PatchCore anomaly detection separately on clean and marked brick crops.
 
-The [technical report](docs/technical-report.pdf) describes the experiments,
-observations and remaining integration work. The robot-motion pipeline and
-PatchCore detector were evaluated as separate components.
+The robot-motion pipeline and PatchCore detector were evaluated as separate
+components.
 
 ## Included code: offline demonstration baseline
 
@@ -67,7 +66,6 @@ camera keys and joint order. CSV output refuses to overwrite an existing file.
 - `junction_one_shot/memory.py`: episode loading and data validation.
 - `junction_one_shot/controller.py`: camera features, matching and dry-run action validation.
 - `junction_one_shot/evaluate.py`: replay/matching comparison and self-test.
-- `docs/technical-report.pdf`: project report.
 
 ## Scope
 
@@ -79,5 +77,5 @@ emergency-stop path. Recorded action ranges are not hardware safety limits.
 
 The project used [Physical AI Studio](https://github.com/open-edge-platform/physical-ai-studio)
 and [LeRobot](https://github.com/huggingface/lerobot). Physical AI Studio is an
-external Apache-2.0 project; this repository contains the project report and
-the standalone offline comparison tool.
+external Apache-2.0 project; this repository contains the standalone offline
+comparison tool.
